@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.8.4](https://github.com/equinor/osdu-python-models/compare/v0.8.3...v0.8.4) (2026-12-01)
+
+
+### Dependencies
+
+* bump astral-sh/setup-uv from 10.3.3 to 10.4.0 in the github-actions group ([#33](https://github.com/equinor/osdu-python-models/issues/33)) ([b08d142](https://github.com/equinor/osdu-python-models/commit/b08d1420e1428843570253efcbb343ee98204d2c))
+
 ## [0.8.3](https://github.com/equinor/osdu-python-models/compare/v0.8.2...v0.8.3) (2026-11-23)
 
 
