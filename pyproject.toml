@@ -3,7 +3,7 @@ name = "osdu-python-models"
 version = "0.8.4"
 description = "Typed Pydantic models for OSDU data payloads — opt-in companion to osdu-python-client"
 readme = "README.md"
-requires-python = ">=3.10"
+requires-python = ">=3.11"
 license = "Apache-2.0"
 license-files = ["LICENSE"]
 authors = [{ name = "Equinor" }]
@@ -12,11 +12,11 @@ classifiers = [
     "Development Status :: 4 - Beta",
     "Intended Audience :: Developers",
     "Programming Language :: Python :: 3",
-    "Programming Language :: Python :: 3.10",
     "Programming Language :: Python :: 3.11",
     "Programming Language :: Python :: 3.12",
     "Programming Language :: Python :: 3.13",
     "Programming Language :: Python :: 3.14",
+    "Programming Language :: Python :: 3.15",
     "Topic :: Software Development :: Libraries",
     "Typing :: Typed",
 ]
@@ -49,7 +49,7 @@ testpaths = ["tests"]
 [tool.ruff]
 # Lint only hand-written sources. `src/osdu_models` is datamodel-codegen output
 # (gitignored, regenerable, never hand-edited), so it is intentionally excluded.
-target-version = "py310"
+target-version = "py311"
 include = ["tools/**/*.py", "tests/**/*.py", "samples/**/*.py"]
 extend-exclude = ["src"]
 
