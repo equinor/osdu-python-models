@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.8.5](https://github.com/equinor/osdu-python-models/compare/v0.8.4...v0.8.5) (2026-12-09)
+
+
+### Dependencies
+
+* bump the github-actions group with 3 updates ([#35](https://github.com/equinor/osdu-python-models/issues/35)) ([fc13a89](https://github.com/equinor/osdu-python-models/commit/fc13a891cd1d18078b65051f51cf9757dbc4c520))
+
 ## [0.8.4](https://github.com/equinor/osdu-python-models/compare/v0.8.3...v0.8.4) (2026-12-01)
 
 
