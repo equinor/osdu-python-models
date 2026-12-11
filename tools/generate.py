@@ -241,7 +241,7 @@ _CODEGEN_OPTS = [
     "--allow-extra-fields",
     "--use-schema-description",
     "--use-field-description",
-    "--target-python-version", "3.10",
+    "--target-python-version", "3.11",
     "--disable-timestamp",
     "--formatters", "black",
 ]
