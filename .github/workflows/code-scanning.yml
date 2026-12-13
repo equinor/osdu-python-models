@@ -19,4 +19,4 @@ jobs:
       contents: read
       actions: read
       security-events: write
-    uses: equinor/ops-actions/.github/workflows/zizmor-codeql.yml@bbce47a916a8ebb8e0d3464e64d353ffcc91c2fa # v9.44.2
+    uses: equinor/ops-actions/.github/workflows/zizmor-codeql.yml@c27f515e0c14fd87b41d29d04e8b4d9e8082e63a # v9.44.3
